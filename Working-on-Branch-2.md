@@ -1,0 +1,3 @@
+- Run remote 
+- copy the remote URL and paste in host webpack config file.
+- Run Host
